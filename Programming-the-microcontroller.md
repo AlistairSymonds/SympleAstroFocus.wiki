@@ -18,6 +18,6 @@ Using the STM32 programmer app, follow these steps (locations labelled above)
 1. Select the "Erasing & programming" tab from the bar at the left
 2. Connect to the ST LINK programmer at the top right (You may need to update the STLINK's firmware, just follow instructions presented)
 3. Browse to the downloaded firmware file
-4. If select the verify - you can tick skip flash erase if upgrading from previous version to save user config.
+4. Select verify after programming - ensure the other two options are unchecked.
 5. Click the start programming button and after a few seconds you should see a green success message in the bottom console.
 
