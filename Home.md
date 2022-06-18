@@ -2,6 +2,10 @@ Welcome to the SympleAstroFocus wiki!
 
 Here we have documentation for various user interactions with the SAF. If there's something which isn't clear or needs more detail - please open an issue.
 
+First you'll need to download the driver from the latest releases - and a FW binary too if flashing yourself. 
+
+Releases: https://github.com/AlistairSymonds/SympleAstroFocus/releases
+
 Depending on which option you're using for HW one of the following reading orders is suggested:
 
 ### Ordered preflashed board from me directly
