@@ -12,7 +12,7 @@ An STM32 programmer (Such a cheap ST-LINKv2)
 
 Connect
 
-![](https://i.imgur.com/VpeO5pb.png)
+![](https://i.imgur.com/3B7XBBg.png)
 
 Using the STM32 programmer app, follow these steps (locations labelled above)
 1. Select the "Erasing & programming" tab from the bar at the left
