@@ -1,5 +1,5 @@
 
-# Perquisites
+# Prerequisites
 
 STM32 programming software:
 https://www.st.com/en/development-tools/stm32cubeprog.html
