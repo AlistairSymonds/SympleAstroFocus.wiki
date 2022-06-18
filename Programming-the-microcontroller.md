@@ -10,7 +10,7 @@ https://github.com/AlistairSymonds/SympleAstroFocus/releases
 An STM32 programmer (Such a cheap ST-LINKv2)
 
 
-Connect
+Connect the VCC, GND, SWCLK and SWDIO pins of the STLINK to the corresponding pins of your PCB.
 
 ![](https://i.imgur.com/3B7XBBg.png)
 
