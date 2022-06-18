@@ -1,4 +1,4 @@
-How these schematics are actually implemented is up to you. The connections are all fairly simple, with only the UART connection having any special requirements. However if you're doing the DIY version I trust you to understand how the connect the 1k resistor or modify the FW to reduce the TMC UART baudrate if needed.
+How these schematics are actually implemented is up to you. The connections are all fairly simple, with only the UART connection having any special requirements. However if you're doing the DIY version I trust you to understand how the connect the 1k resistor or modify the FW to reduce the TMC UART baudrate if needed. These instructions have been tested, but not exhaustively and not the primary aim of this project - for a hassle free experience consider the custom PCB.
 
 Make the Following direction connections between STM32 Microcontroller and TMC2209 module:
 * STM32 3v3 <-> TMC2209 VCC_IO 
