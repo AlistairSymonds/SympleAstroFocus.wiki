@@ -14,8 +14,16 @@ Depending on which option you're using for HW one of the following reading order
 ### Ordered an assembled board from JLCPCB
 * https://github.com/AlistairSymonds/SympleAstroFocus/wiki/Programming-the-microcontroller
 * https://github.com/AlistairSymonds/SympleAstroFocus/wiki/Initial-and-Sensorless-Homing-Parameter-Selection
+* Extra HW needed: 
+  * STLINK to program PCB
 
 ### Creating your own HW from readily available TMC2209 and STM32f103 modules:
 * https://github.com/AlistairSymonds/SympleAstroFocus/wiki/Bluepill-and-bigtreetech-TMC2209-assembly-Guide
 * https://github.com/AlistairSymonds/SympleAstroFocus/wiki/Programming-the-microcontroller
 * https://github.com/AlistairSymonds/SympleAstroFocus/wiki/Initial-and-Sensorless-Homing-Parameter-Selection
+* Extra HW needed: 
+  * STM32F103 Bluepill devboard
+  * TMC2209 Stepper Module
+  * 1k resistor
+  * Means to wire up/connect the two modules
+  * STLINK to program Bluepill
